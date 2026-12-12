@@ -49,6 +49,8 @@ Most people made the same four or five groups (a hero or header area, search and
 | ![Palette](assets/palette.jpg) | ![Typography](assets/typography.jpg) |
 
 ### Wireframes, then the final design
+
+**[Open the full wireframes and interactive prototype in Figma](https://www.figma.com/design/S3WvxXTkYWIQQOURw0vcqk/Untitled?node-id=0-1)**
 Wireframes come first because they settle layout and flow without colour or images to distract from them. After the wireframes were clear, I applied the style guide in Figma.
 
 **1. Hero page.** Two clear actions: *Find a Branch* and *View Menu*.
@@ -75,7 +77,7 @@ Wireframes come first because they settle layout and flow without colour or imag
 |---|---|
 | ![Branch card wireframe](assets/wf-branch.jpg) | ![Branch card](assets/branch.jpg) |
 
-**[Open the Figma file](https://www.figma.com/design/S3WvxXTkYWIQQOURw0vcqk/Untitled?node-id=0-1)** to see all the wireframes and the interactive prototype. The prototype is interactive: the logo returns to the home page, the search icon or Enter opens the results, and the filter buttons reorder or filter the cards.
+The prototype is interactive: the logo returns to the home page, the search icon or Enter opens the results, and the filter buttons reorder or filter the cards.
 
 ## Tools
 `Figma` `Miro` `UI/UX` `Information architecture` `Wireframing` `Prototyping` `WCAG` `Usability evaluation`
