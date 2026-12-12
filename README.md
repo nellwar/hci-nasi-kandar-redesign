@@ -2,8 +2,6 @@
 
 A user-centred redesign of a restaurant chain's website, done in three stages: **parallel sketching with peer evaluation, participatory design with card sorting, and a style guide with wireframes and a clickable high-fidelity prototype.**
 
-**Figma prototype:** [open in Figma](https://www.figma.com/design/S3WvxXTkYWIQQOURw0vcqk/Untitled?node-id=0-1)
-
 > University project (Human-Computer Interaction, individual). Only the design process and selected screens are published here. The full report is not public.
 
 ## The problem
@@ -77,7 +75,7 @@ Wireframes come first because they settle layout and flow without colour or imag
 |---|---|
 | ![Branch card wireframe](assets/wf-branch.jpg) | ![Branch card](assets/branch.jpg) |
 
-The Figma prototype is interactive: the logo returns to the home page, the search icon or Enter opens the results, and the filter buttons reorder or filter the cards.
+**[Open the Figma file](https://www.figma.com/design/S3WvxXTkYWIQQOURw0vcqk/Untitled?node-id=0-1)** to see all the wireframes and the interactive prototype. The prototype is interactive: the logo returns to the home page, the search icon or Enter opens the results, and the filter buttons reorder or filter the cards.
 
 ## Tools
 `Figma` `Miro` `UI/UX` `Information architecture` `Wireframing` `Prototyping` `WCAG` `Usability evaluation`
